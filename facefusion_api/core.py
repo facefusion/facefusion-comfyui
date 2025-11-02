@@ -7,7 +7,7 @@ import torch
 from comfy.comfy_types import IO
 from comfy_api.input_impl.video_types import VideoFromComponents
 from comfy_api.util import VideoComponents
-from comfy_api_nodes.apinode_utils import bytesio_to_image_tensor, tensor_to_bytesio
+from comfy_api_nodes.util import bytesio_to_image_tensor, tensor_to_bytesio
 from httpx import Client as HttpClient, Headers
 from httpx_retries import Retry, RetryTransport
 from torch import Tensor
